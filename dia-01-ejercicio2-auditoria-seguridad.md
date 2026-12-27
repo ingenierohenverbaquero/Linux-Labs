@@ -59,4 +59,4 @@ sudo systemctl status apache2
 (debe mostrar "active (running)")
 
 ## Corrección
-En la primera versión solo cambiaba el dueño de auditoria.txt, y el auditor no podía abrirlo.
+En la primera versión solo cambiaba el dueño de auditoria.txt y el auditor no podía abrirlo.
