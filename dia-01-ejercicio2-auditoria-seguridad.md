@@ -1,5 +1,5 @@
 ## Ejercicio 2 - Auditoría de seguridad
-Escenario: el jefe de TI sospecha accesos no autorizados y pide revisar y asegurar el servidor.
+Escenario: El jefe de TI sospecha accesos no autorizados y pide revisar y asegurar el servidor.
 
 ### 1. Crear usuario auditor con su carpeta personal:
 ```bash
